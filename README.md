@@ -20,7 +20,7 @@ And I write about agentic commerce, AI agents that shop and sell, at [AISell](ht
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h3>500+</h3>Amazon businesses<br>on DataDoe</td>
+    <td align="center" width="25%"><h3>800+</h3>Amazon businesses<br>on DataDoe</td>
     <td align="center" width="25%"><h3>200+</h3>systems built for<br>e-commerce</td>
     <td align="center" width="25%"><h3>170+</h3>Amazon data<br>tables for AI</td>
     <td align="center" width="25%"><h3>11K+</h3>YouTube<br>subscribers</td>
