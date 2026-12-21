@@ -57,9 +57,9 @@ And I write about agentic commerce, AI agents that shop and sell, at [AISell](ht
 I teach Amazon sellers, brands and agencies to run their business with Claude, ChatGPT and MCP, on real accounts. New here? Start with my free course, [Claude for Amazon Sellers](https://www.datadoe.com/courses/amazon-claude): nine short lessons, no code.
 
 <p align="center">
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=6MKx8i5aigk"><img width="32%" src="https://i.ytimg.com/vi/6MKx8i5aigk/mqdefault.jpg" alt="Amazon Seller Marketing Strategy: How We Plan It with AI Agents" title="Amazon Seller Marketing Strategy: How We Plan It with AI Agents"></a>
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=wT06VVrEswo"><img width="32%" src="https://i.ytimg.com/vi/wT06VVrEswo/mqdefault.jpg" alt="Inside a Polish AI Startup: Behind the Scenes with Our Engineers" title="Inside a Polish AI Startup: Behind the Scenes with Our Engineers"></a>
+<a href="https://www.youtube.com/watch?v=6MKx8i5aigk"><img width="32%" src="https://i.ytimg.com/vi/6MKx8i5aigk/mqdefault.jpg" alt="Amazon Seller Marketing Strategy: How We Plan It with AI Agents" title="Amazon Seller Marketing Strategy: How We Plan It with AI Agents"></a>
 <a href="https://www.youtube.com/watch?v=DFkMAvDobOc"><img width="32%" src="https://i.ytimg.com/vi/DFkMAvDobOc/mqdefault.jpg" alt="claude and house mix 01" title="claude and house mix 01"></a>
-<a href="https://www.youtube.com/watch?v=AA8VGwcqXok"><img width="32%" src="https://i.ytimg.com/vi/AA8VGwcqXok/mqdefault.jpg" alt="Claude Code Tutorial for Amazon Sellers &lpar;Beginner to Pro&rpar;" title="Claude Code Tutorial for Amazon Sellers &lpar;Beginner to Pro&rpar;"></a>
 <!-- YOUTUBE:END -->
 </p>
 
